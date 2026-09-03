@@ -146,7 +146,9 @@ section {
 	font-optical-sizing: auto;
 	font-weight: 400;
 	font-size: 72px;
-	text-shadow: -1px -1px 0 var(--secondary-font-color), 1px -1px 0 var(--secondary-font-color), -1px 1px 0 var(--secondary-font-color), 1px  1px 0 var(--secondary-font-color);
+	/*text-shadow: -1px -1px 0 var(--secondary-font-color), 1px -1px 0 var(--secondary-font-color), -1px 1px 0 var(--secondary-font-color), 1px  1px 0 var(--secondary-font-color);*/
+	-webkit-text-stroke: 1px var(--secondary-font-color);
+	paint-order: stroke fill;
 	width: fit-content;
 	grid-column: 1 / 13;
 	grid-row: 2 / 3;
@@ -182,7 +184,9 @@ section {
 	font-family: var(--secondary-font);
 	font-size: 50px;
 	font-weight: 400;
-	text-shadow: -1px -1px 0 var(--secondary-font-color), 1px -1px 0 var(--secondary-font-color), -1px 1px 0 var(--secondary-font-color), 1px  1px 0 var(--secondary-font-color);
+	-webkit-text-stroke: 1px var(--secondary-font-color);
+	paint-order: stroke fill;
+	/*text-shadow: -1px -1px 0 var(--secondary-font-color), 1px -1px 0 var(--secondary-font-color), -1px 1px 0 var(--secondary-font-color), 1px  1px 0 var(--secondary-font-color);*/
 }
 
 @media screen and (min-width: 750px) {
