@@ -10,84 +10,230 @@
 		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
 	</head>
 	<body>
-		<section class="sidebar">
-			<div class="sidebar-introduction">
-				<img class="absolute--left sticker" src="images/pink-stamp.png">
-				<img class="absolute--right sticker rotate-45" src="images/red-heart-button.png">
-				<img class="absolute--right sticker absolute--bottom" src="images/clover.png">
-				<div class="introduction-text">
-					<p>Hi, I'm</p>
-					<h1>Sarah Azman</h1>
-					<p>A freelance web developer based in Kuala Lumpur, Malaysia.</p>
-				</div>
+		<section class="marquee">
+		  <div class="marquee__container" id="marqueeContainer">
+		    <div class="marquee__group">
+		      <span class="marquee__text text-sm">★</span>
+		      <span class="marquee__text text-sm">Shopify Theme Customization</span>
+		      <span class="marquee__text text-sm">★</span>
+		      <span class="marquee__text text-sm">Technical Support & Maintenance</span>
+		      <span class="marquee__text text-sm">★</span>
+		      <span class="marquee__text text-sm">App Installation & Set-Up</span>
+		      <span class="marquee__text text-sm">★</span>
+		      <span class="marquee__text text-sm">Build Custom Sections</span>
+		      <span class="marquee__text text-sm">★</span>
+		      <span class="marquee__text text-sm">Mobile Optimization</span>
+		    </div>
+		  </div>
+		</section>
+		<section class="introduction">
+			<p class="caption text-lg">Hi, I'm</p>
+			<h1 class="title">Sarah Azman</h1>
+			<p class="description text-md">A freelance Shopify front-end developer based in Kuala Lumpur, Malaysia. I specialize in turning your design wireframes into fully functional, custom-built stores. Beyond standard theme customization, I build bespoke sections and features that aren't available out-of-the-box in Shopify's Online Store 2.0 themes.</p>
+			<div class="links">
+				<a href="https://www.linkedin.com/in/sarah-aniyah-azman/">[ LinkedIn ]</a>
 			</div>
-			<div class="sidebar-body">
-				<p>With a background in information systems, I started my professional career as
-				 a QA & Business Analyst before shifting to web design and development.</p>
-			</div>
-			<br>
+			<!--
 			<div class="sidebar-contact">
 				<p><strong>Let's work together!</strong></p>
 				<div class="email"><a href="mailto:azmansarahaniyah@gmail.com">azmansarahaniyah@gmail.com</a>
 			</div>
+			-->
 		</section>
-		<section class="main">
+		<section class="services">
+			<h2>Services</h2>
+			<p class="text-md">As a sole-practice developer with 4 years of experience, I've helped businesses who have outgrown their old website templates transition into full rebuilds. I sit somewhere between designer and developer, so the result stays fast, optimized for conversion, and doesn't need me forever so users with zero coding knowledge are able to maintain and manage content.</p>
+			<ul class="skills">
+				<li>
+					<div>
+						<div class="text-lg">Theme development</div>
+						<div class="skills__description text-sm">Dawn, Archetype, Clean Canvas themes, custom Liquid sections and blocks</div>
+					</div>
+					<span class="tag blue">Liquid</span>
+				</li>
+				<li>
+					<div>
+						<div class="text-lg">Page builder</div>
+						<div class="skills__description text-sm">Pagefly, GemPages and Replo, built to your spec</div>
+					</div>
+					<span class="tag mint">Apps</span>
+				</li>
+				<li>
+					<div>
+						<div class="text-lg">Optimized for all devices</div>
+						<div class="skills__description text-sm">Responsive theme that automatically adjusts to fit different screen sizes</div>
+					</div>
+					<span class="tag orange">Optimization</span>
+				</li>
+				<li>
+					<div>
+						<div class="text-lg">Reviews & social proof</div>
+						<div class="skills__description text-sm">Loox, Okendo, Judge.me + more, all installed, styled and embed</div>
+					</div>
+					<span class="tag mint">Apps</span>
+				</li>
+				<li>
+					<div>
+						<div class="text-lg">Translations & Shopify Markets</div>
+						<div class="skills__description text-sm">Weglot, Langify, T Lab, with Markets and domain configuration</div>
+					</div>
+					<span class="tag mint">Apps</span>
+				</li>
+				<li>
+					<div>
+						<div class="text-lg">Design to development conversion</div>
+						<div class="skills__description text-sm">Turn your design wireframes or prototypes into a pixel-perfect Shopify build</div>
+					</div>
+					<span class="tag blue">Liquid</span>
+				</li>
+				<li>
+					<div>
+						<div class="text-lg">Technical support & website maintenance</div>
+						<div class="skills__description text-sm">I handle all of your website's development, improvement and technical issues on a long-term basis</div>
+					</div>
+					<span class="tag orange">Optimization</span>
+				</li>
+				<li>
+					<div>
+						<div class="text-lg">Bundles & subscriptions</div>
+						<div class="skills__description text-sm">Shopify Bundles, Recharge, Loop, Stay AI, Kaching + more</div>
+					</div>
+					<span class="tag mint">Apps</span>
+				</li>
+			</ul>
+		</section>
+		<section class="work">
+			<h2>Work</h2>
 			<div class="project">
 				<a href="https://vitanord.com/">
 					<img src="images/cover-vitanord.png">
-					<h2 class="uppercase">Vitanord</h2>
-					<p class="secondary"><span>#development</span></p>
+					<h3 class="text-3xl uppercase">Vitanord</h3>
+					<div class="project__description text-md">Custom sections (logo marquee, video banner, multi-collection with tabs, testimonial block etc.) built inside Dawn's existing architecture.</div>
+					<div class="stack">
+						<span>Dawn</span>
+						<span>Custom Sections & Blocks</span>
+						<span>T Lab Translations</span>
+						<span>Appstle Subscriptions</span>
+					</div>
 				</a>
 			</div>
 			<div class="project">
 				<a href="https://gamoseries.com/">
 					<img src="images/cover-gamoseries.png">
-					<h2 class="uppercase">Gamoseries</h2>
-					<p class="secondary"><span>#development</span></p>
+					<h3 class="text-3xl uppercase">GamoSeries</h3>
+					<div class="project__description text-md">Product page customization of Vision by Fuel Themes to stacked media layout, ensuring video displays first.</div>
+					<div class="stack">
+						<span>Vision</span>
+						<span>Product Page Customization</span>
+					</div>
 				</a>
 			</div>
 			<div class="project">
 				<a href="https://dermao.com/">
 					<img src="images/cover-dermao.png">
-					<h2 class="uppercase">Dermao</h2>
-					<p class="secondary"><span>#design</span><span>#development</span></p>
+					<h3 class="text-3xl uppercase">Dermao</h3>
+					<div class="project__description text-md">Mixed build of Dawn and PageFly sections, utilizing metafields for product templates. Custom mega menu that opens on hover and displays product cards for each collection link.</div>
+					<div class="stack">
+						<span>Dawn</span>
+						<span>Custom Sections & Blocks</span>
+						<span>PageFly</span>
+						<span>T Lab Translations</span>
+						<span>Kaching Bundles & Subscriptions</span>
+						<span>Judge.me Reviews</span>
+					</div>
 				</a>
 			</div>
 			<div class="project">
 				<a href="https://pastelgrid.com/">
 					<img src="images/cover-pastel-grid.png">
-					<h2 class="uppercase">Pastel Grid</h2>
-					<p class="secondary"><span>#development</span></p>
+					<h3 class="text-3xl uppercase">Pastel Grid</h3>
+					<div class="project__description text-md">A clean site that lets Dawn shine with minimal changes. Full responsive image section, ATC buttons on product card image hover, draggable slider for featured collections, and most notably, a build-it-yourself multicolumn section where you can build blocks of images, text, and buttons in any column and row configuration.</div>
+					<div class="stack">
+						<span>Dawn</span>
+						<span>Custom Sections & Blocks</span>
+					</div>
 				</a>
 			</div>
 			<div class="project">
 				<a href="https://meonutrition.com">
 					<img src="images/cover-meo.png">
-					<h2 class="uppercase">Meo Nutrition</h2>
-					<p class="secondary"><span>#design</span><span>#development</span></p>
+					<h3 class="text-3xl uppercase">Meo Nutrition</h3>
+					<div class="project__description text-md">Minimog as a base, with sections including Collection & Product pages built using PageFly according to the client's requirements. Optimized for high conversion on mobile, I liasied with the Stay AI team to build a customized subscription block that integrates seamlessly with PageFly.</div>
+					<div class="stack">
+						<span>Minimog</span>
+						<span>Stay AI Subscriptions</span>
+						<span>PageFly</span>
+						<span>Okendo Reviews</span>
+					</div>
 				</a>
 			</div>
 			<div class="project">
 				<a href="https://dauntlesscreativelabs.com">
 					<img src="images/cover-dauntless.png">
-					<h2 class="uppercase">Dauntless Creative Labs</h2>
-					<p class="secondary"><span>#design</span><span>#development</span><span>#wordpress</span></p>
+					<h3 class="text-3xl uppercase">Dauntless Creative Labs</h2>
+					<div class="project__description text-md">Dauntless is home to an agency of creatives from all over the globe, with backgrounds in everything from e-sports to finance.</div>
+					<div class="stack">
+						<span>Wordpress</span>
+					</div>
 				</a>
 			</div>
 			<div class="project">
 				<a href="https://nomobark.com/">
 					<img src="images/cover-nomobark.png">
-					<h2 class="uppercase">NomoBark</h2>
-					<p class="secondary"><span>#design</span><span>#development</span></p>
+					<h3 class="text-3xl uppercase">NomoBark</h2>
+					<div class="project__description text-md">Minimog as a base, with product pages built using PageFly according to the client's strict requirements. The product page is a proven high-converting template that follows modern best e-commerce practices: mobile-first design, social proof, a fast CRP.</div>
+					<div class="stack">
+						<span>Minimog</span>
+						<span>PageFly</span>
+					</div>
 				</a>
 			</div>
 			<div class="project">
 				<a href="https://mplusmenopause.com/">
 					<img src="images/cover-menoplus.png">
-					<h2 class="uppercase">Menoplus</h2>
-					<p class="secondary"><span>#development</span></p>
+					<h3 class="text-3xl uppercase">MenoPlus</h3>
+					<div class="project__description text-md">A clean and high-performing design using Impule by Archetype Themes, tailored towards women in their 50's and above.</div>
+					<div class="stack">
+						<span>Impulse</span>
+					</div>
 				</a>
+			</div>
+		</section>
+		<section class="contact">
+			<div class="contact__panel">
+				<h2>Have a Shopify theme that needs some care?</h2>
+				<div class="email text-lg">azmansarahaniyah@gmail.com</div>
+				<a class="email__btn" href="mailto:@azmansarahaniyah.gmail.com">Book a Project →</a>
 			</div>
 		</section>
 	</body>
 </html>
+
+<script>
+	function setupMarquee(containerSelector) {
+	  const container = document.querySelector(containerSelector);
+	  const original = container.querySelector('.marquee__group');
+	  const marqueeEl = container.closest('.marquee');
+
+	  const minWidth = marqueeEl.offsetWidth * 2;
+
+	  while (container.scrollWidth < minWidth) {
+	    const clone = original.cloneNode(true);
+	    clone.setAttribute('aria-hidden', 'true');
+	    container.appendChild(clone);
+	  }
+
+	  const currentGroups = Array.from(container.children);
+	  currentGroups.forEach(group => {
+	    const clone = group.cloneNode(true);
+	    clone.setAttribute('aria-hidden', 'true');
+	    container.appendChild(clone);
+	  });
+
+	  const pxPerSecond = 60;
+	  const setWidth = container.scrollWidth / 2;
+	  marqueeEl.style.setProperty('--marquee-duration', `${setWidth / pxPerSecond}s`);
+	}
+
+	setupMarquee('#marqueeContainer');
+</script>
